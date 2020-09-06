@@ -1,1 +1,1 @@
-Welcome to the create-react-app wiki! [Vercel Pagination]
+Welcome to the create-react-app wiki! [[Vercel Usage]]
